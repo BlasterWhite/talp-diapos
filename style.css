@@ -1,0 +1,27 @@
+:root { --bg:#f6f5f2; --panel:#fff; --text:#1f2328; --muted:#6b6f76; --line:#d9d6cf; --accent:#8a6a1f; }
+:root[data-theme=dark] { --bg:#16171a; --panel:#1f2125; --text:#e6e4df; --muted:#9a9da3; --line:#363940; --accent:#d7b56d; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+html { scroll-padding-top:4rem; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,sans-serif; }
+header { position:sticky; top:0; z-index:2; display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; padding:.5rem .75rem; background:var(--bg); border-bottom:1px solid var(--line); }
+select, input, button, textarea { font:inherit; color:inherit; background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:.25rem .5rem; }
+#search { flex:1; min-width:10rem; }
+h1 { margin:2rem 1rem 0; color:var(--accent); }
+.row { display:grid; grid-template-columns:1fr 1fr; gap:1rem; padding:1rem; border-bottom:1px solid var(--line); align-items:start; }
+.slide { position:sticky; top:4rem; min-width:0; }
+.slide img { display:block; width:100%; height:auto; background:#fff; box-shadow:0 1px 6px #0003; }
+.slide small { color:var(--muted); }
+article { min-width:0; background:var(--panel); border-radius:8px; padding:.8rem 1.2rem; overflow-wrap:anywhere; }
+h2 { font-size:1.15rem; margin:0 0 .5rem; }
+h3 { font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:var(--accent); margin:1rem 0 .2rem; }
+p, ul { margin:.4rem 0; }
+.stars { color:var(--accent); }
+pre { background:var(--bg); padding:.6rem .8rem; border-radius:6px; overflow:auto; white-space:pre-wrap; }
+table { border-collapse:collapse; margin:.4rem 0; }
+td { border:1px solid var(--line); padding:.15rem .6rem; }
+.trap { border-left:4px solid #c2571a; padding-left:.8rem; margin:.8rem 0; }
+details { margin-top:.8rem; color:var(--muted); }
+textarea { display:block; width:100%; min-height:5rem; }
+video { width:100%; margin-top:.5rem; }
+@media (max-width:800px) { .row { grid-template-columns:1fr; } .slide { position:static; } }

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TALP : les diapos annotées</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <select id="jump" aria-label="Aller à un chapitre"></select>
+  <input id="search" type="search" placeholder="Filtrer les diapos (ex. : BLEU, formant, MOS)">
+  <label><input id="essential" type="checkbox"> ★★★ seulement</label>
+  <span id="count"></span>
+  <button id="theme" title="Thème clair / sombre">◐</button>
+</header>
+<main id="pages"></main>
+<script src="data/courses.js"></script>
+<script src="data/mt.js"></script>
+<script src="data/intro.js"></script>
+<script src="data/tts.js"></script>
+<script src="data/annexes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
